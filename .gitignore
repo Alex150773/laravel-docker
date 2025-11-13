@@ -1,0 +1,10 @@
+# Ignorar arquivos gerados pelo Laravel no diretório src
+/src/.env
+/src/.env.*
+/src/vendor/
+/src/node_modules/
+/src/storage/framework/cache/data/
+
+# Ignore editor/OS files
+.vscode/
+.DS_Store
